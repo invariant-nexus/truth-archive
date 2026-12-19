@@ -1,16 +1,68 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-19T07:26:11.657Z",
+  "generatedAt": "2026-12-19T13:26:11.414Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 286,
+    "claims": 289,
     "documented": 61,
-    "sources": 781,
-    "citedSources": 521,
+    "sources": 784,
+    "citedSources": 524,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0356",
+      "numId": 356,
+      "filename": "C-0356-oronce-fine-map-tartary-1731.md",
+      "title": "Oronce Finé's Map of Tartary (1531)",
+      "domain": "Cartography",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0900"
+      ],
+      "related": [
+        "C-0355"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0355",
+      "numId": 355,
+      "filename": "C-0355-piri-reis-map-tartary-representation.md",
+      "title": "Piri Reis Map's Representation of Tartary",
+      "domain": "Cartography",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0899"
+      ],
+      "related": [
+        "C-0354"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0354",
+      "numId": 354,
+      "filename": "C-0354-tartary-mentions-in-encyclopaedia-britannica.md",
+      "title": "Tartary Mentions in Encyclopædia Britannica",
+      "domain": "Cartography",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0898"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0353",
       "numId": 353,
@@ -5223,6 +5275,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0900",
+      "numId": 900,
+      "filename": "S-0900-oronce-fine-map-1531.md",
+      "title": "Oronce Finé Map",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bibliothèque Nationale de France",
+      "dateOfObject": "1531",
+      "verifyAt": "https://gallica.bnf.fr/ark:/12148/btv1b10508436c",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0899",
+      "numId": 899,
+      "filename": "S-0899-piri-reis-map-1513.md",
+      "title": "Piri Reis Map",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Topkapi Palace Museum",
+      "dateOfObject": "1513",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0898",
+      "numId": 898,
+      "filename": "S-0898-encyclopaedia-britannica-1875.md",
+      "title": "Encyclopædia Britannica, 9th Edition",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1875",
+      "verifyAt": "https://www.loc.gov/item/05026761/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0897",
       "numId": 897,
