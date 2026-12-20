@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-19T13:26:11.414Z",
+  "generatedAt": "2026-12-20T01:26:10.078Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 289,
+    "claims": 292,
     "documented": 61,
-    "sources": 784,
-    "citedSources": 524,
+    "sources": 787,
+    "citedSources": 527,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0359",
+      "numId": 359,
+      "filename": "C-0359-operation-northwoods.md",
+      "title": "Operation Northwoods and the Joint Chiefs Memo",
+      "domain": "Intelligence Programs",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0903"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0358",
+      "numId": 358,
+      "filename": "C-0358-mkultra-surviving-files.md",
+      "title": "MKUltra Surviving CIA Files",
+      "domain": "Intelligence Programs",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0902"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0357",
+      "numId": 357,
+      "filename": "C-0357-operation-paperclip.md",
+      "title": "Operation Paperclip and the JIOA Files",
+      "domain": "Intelligence Programs",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0901"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0356",
       "numId": 356,
@@ -5275,6 +5323,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0903",
+      "numId": 903,
+      "filename": "S-0903-operation-northwoods.md",
+      "title": "Operation Northwoods Declassified Documents",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1962",
+      "verifyAt": "https://www.archives.gov/research/joint-chiefs/northwoods",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0902",
+      "numId": 902,
+      "filename": "S-0902-mkultra-surviving-files.md",
+      "title": "MKUltra Declassified Files",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1953-1973",
+      "verifyAt": "https://www.archives.gov/research/cia/mkultra",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0901",
+      "numId": 901,
+      "filename": "S-0901-operation-paperclip.md",
+      "title": "JIOA Files on Operation Paperclip",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1945-1955",
+      "verifyAt": "https://www.archives.gov/research/operation-paperclip",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0900",
       "numId": 900,
