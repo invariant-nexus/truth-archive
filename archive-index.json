@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-20T01:26:10.078Z",
+  "generatedAt": "2026-12-20T13:26:26.242Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 292,
-    "documented": 61,
-    "sources": 787,
-    "citedSources": 527,
+    "claims": 295,
+    "documented": 62,
+    "sources": 793,
+    "citedSources": 533,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0362",
+      "numId": 362,
+      "filename": "C-0362-thermite-residue-analysis.md",
+      "title": "Thermite Residue Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0908",
+        "S-0909"
+      ],
+      "related": [
+        "C-0098",
+        "C-0108"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0361",
+      "numId": 361,
+      "filename": "C-0361-pentagon-entry-hole-analysis.md",
+      "title": "Pentagon Entry Hole Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-20",
+      "sources": [
+        "S-0906",
+        "S-0907"
+      ],
+      "related": [
+        "C-0093",
+        "C-0108"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0360",
+      "numId": 360,
+      "filename": "C-0360-wtc7-freefall-analysis.md",
+      "title": "WTC 7 Freefall Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0904",
+        "S-0905"
+      ],
+      "related": [
+        "C-0093",
+        "C-0098"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0359",
       "numId": 359,
@@ -5323,6 +5383,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0909",
+      "numId": 909,
+      "filename": "S-0909-nist-foia-thermite-analysis.md",
+      "title": "NIST FOIA Thermite Analysis",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2001",
+      "verifyAt": "https://www.nist.gov/publications",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0908",
+      "numId": 908,
+      "filename": "S-0908-harrit-thermite-study.md",
+      "title": "Thermite Residue Study by Harrit et al.",
+      "tier": "1",
+      "type": "peer-reviewed",
+      "holder": "Bentham Open",
+      "dateOfObject": "2009",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0907",
+      "numId": 907,
+      "filename": "S-0907-pentagon-engineering-reports.md",
+      "title": "Pentagon Engineering Reports",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2001",
+      "verifyAt": "https://www.nist.gov/publications",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0906",
+      "numId": 906,
+      "filename": "S-0906-pentagon-damage-report.md",
+      "title": "Pentagon Damage Report",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2001",
+      "verifyAt": "https://www.nist.gov/publications",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0905",
+      "numId": 905,
+      "filename": "S-0905-ua-wtc7-study.md",
+      "title": "University of Alaska Fairbanks WTC7 Study",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "University of Alaska Fairbanks",
+      "dateOfObject": "2020",
+      "verifyAt": "https://www.uaf.edu/structural-engineering/wtc7-study",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0904",
+      "numId": 904,
+      "filename": "S-0904-fema-bpat-report.md",
+      "title": "FEMA BPAT Report Appendix C",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Federal Emergency Management Agency (FEMA)",
+      "dateOfObject": "2001",
+      "verifyAt": "https://www.fema.gov/pdf/library/fema403_appc.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0903",
       "numId": 903,
