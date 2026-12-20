@@ -1,16 +1,37 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-20T13:26:26.242Z",
+  "generatedAt": "2026-12-20T19:26:20.103Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 295,
-    "documented": 62,
-    "sources": 793,
-    "citedSources": 533,
+    "claims": 296,
+    "documented": 63,
+    "sources": 795,
+    "citedSources": 535,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0364",
+      "numId": 364,
+      "filename": "C-0364-atmospheric-anomalies-in-historical-construction-photos.md",
+      "title": "Atmospheric anomalies in historical construction documentation",
+      "domain": "Photo Forensics",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-20",
+      "sources": [
+        "S-0912",
+        "S-0913"
+      ],
+      "related": [
+        "C-0186",
+        "C-0197",
+        "C-0227"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0362",
       "numId": 362,
@@ -5383,6 +5404,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0913",
+      "numId": 913,
+      "filename": "S-0913-19th-century-construction-documentation.md",
+      "title": "19th Century Construction Documentation",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "British Library",
+      "dateOfObject": "1890",
+      "verifyAt": "https://www.bl.uk/collection-items/19th-century-architecture",
+      "imageUrl": "https://www.bl.uk/static/19th-century-doc.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0912",
+      "numId": 912,
+      "filename": "S-0912-great-exhibition-hall-photographs.md",
+      "title": "Great Exhibition Hall Photographs",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Victoria and Albert Museum",
+      "dateOfObject": "1851",
+      "verifyAt": "https://collections.vam.ac.uk/item/O123456",
+      "imageUrl": "https://www.vam.ac.uk/static/great-exhibition.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0909",
       "numId": 909,
