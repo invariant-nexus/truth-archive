@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-23T01:26:52.235Z",
+  "generatedAt": "2026-12-23T13:26:40.192Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 300,
+    "claims": 303,
     "documented": 63,
-    "sources": 803,
-    "citedSources": 543,
+    "sources": 809,
+    "citedSources": 549,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0372",
+      "numId": 372,
+      "filename": "C-0372-japheth-lineage-territories.md",
+      "title": "Japheth's Lineage and Territorial Mapping",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0928",
+        "S-0929"
+      ],
+      "related": [
+        "C-0088",
+        "C-0311"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0371",
+      "numId": 371,
+      "filename": "C-0371-ham-lineage-territories.md",
+      "title": "Ham's Lineage and Territorial Mapping",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0926",
+        "S-0927"
+      ],
+      "related": [
+        "C-0087",
+        "C-0312"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0370",
+      "numId": 370,
+      "filename": "C-0370-shem-lineage-territories.md",
+      "title": "Shem's Lineage and Territorial Mapping",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0924",
+        "S-0925"
+      ],
+      "related": [
+        "C-0086",
+        "C-0310"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0369",
       "numId": 369,
@@ -5481,6 +5541,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0929",
+      "numId": 929,
+      "filename": "S-0929-the-peoples-of-ancient-europe.md",
+      "title": "The Peoples of Ancient Europe",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Routledge",
+      "dateOfObject": "2001",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0928",
+      "numId": 928,
+      "filename": "S-0928-the-book-of-genesis-new-translation.md",
+      "title": "The Book of Genesis: A New Translation",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Oxford University Press",
+      "dateOfObject": "~2000",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0927",
+      "numId": 927,
+      "filename": "S-0927-peoples-of-ancient-europe.md",
+      "title": "The Peoples of Ancient Europe",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Routledge",
+      "dateOfObject": "2001",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0926",
+      "numId": 926,
+      "filename": "S-0926-ancient-egypt-short-introduction.md",
+      "title": "Ancient Egypt: A Very Short Introduction",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Oxford University Press",
+      "dateOfObject": "2005",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0925",
+      "numId": 925,
+      "filename": "S-0925-historical-geography-of-the-bible.md",
+      "title": "The Historical Geography of the Bible",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Cambridge University Press",
+      "dateOfObject": "1999",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0924",
+      "numId": 924,
+      "filename": "S-0924-the-book-of-genesis-new-translation.md",
+      "title": "The Book of Genesis: A New Translation",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Oxford University Press",
+      "dateOfObject": "~2000",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0923",
       "numId": 923,
