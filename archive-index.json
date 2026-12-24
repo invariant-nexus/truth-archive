@@ -1,16 +1,56 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-24T07:26:15.632Z",
+  "generatedAt": "2026-12-24T13:26:39.494Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 307,
+    "claims": 309,
     "documented": 63,
-    "sources": 813,
-    "citedSources": 553,
+    "sources": 817,
+    "citedSources": 557,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0381",
+      "numId": 381,
+      "filename": "C-0381-bretton-woods-agreement-1944.md",
+      "title": "Bretton Woods Agreement of 1944 and Its Long-term Effects",
+      "domain": "Financial Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0940",
+        "S-0941"
+      ],
+      "related": [
+        "C-0099",
+        "C-0101"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0379",
+      "numId": 379,
+      "filename": "C-0379-federal-reserve-act-1913-implications.md",
+      "title": "Federal Reserve Act of 1913 and Its Implications",
+      "domain": "Financial Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0936",
+        "S-0937"
+      ],
+      "related": [
+        "C-0099",
+        "C-0109"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0378",
       "numId": 378,
@@ -5607,6 +5647,62 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0941",
+      "numId": 941,
+      "filename": "S-0941-bretton-woods-agreements-act-1945.md",
+      "title": "Bretton Woods Agreements Act",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "U.S. Government Publishing Office",
+      "dateOfObject": "1945",
+      "verifyAt": "https://www.govinfo.gov/app/details/USCODE-2010-title22/USCODE-2010-title22-chap6",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0940",
+      "numId": 940,
+      "filename": "S-0940-bretton-woods-agreement-1944.md",
+      "title": "Bretton Woods Conference Documentation",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives",
+      "dateOfObject": "1944",
+      "verifyAt": "https://www.archives.gov/exhibits/bretton_woods/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0937",
+      "numId": 937,
+      "filename": "S-0937-federal-reserve-history-book.md",
+      "title": "The Federal Reserve: A History",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Federal Reserve Bank of St. Louis",
+      "dateOfObject": "2013",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0936",
+      "numId": 936,
+      "filename": "S-0936-federal-reserve-act-1913.md",
+      "title": "Federal Reserve Act",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives",
+      "dateOfObject": "1913",
+      "verifyAt": "https://www.archives.gov/exhibits/american_originals/fedresrv.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0935",
       "numId": 935,
