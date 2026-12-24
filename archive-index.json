@@ -1,16 +1,66 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-24T13:26:39.494Z",
+  "generatedAt": "2026-12-24T19:26:26.399Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 309,
-    "documented": 63,
-    "sources": 817,
-    "citedSources": 557,
+    "claims": 312,
+    "documented": 66,
+    "sources": 820,
+    "citedSources": 560,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0384",
+      "numId": 384,
+      "filename": "C-0384-operation-northwoods-memo.md",
+      "title": "Operation Northwoods Memo",
+      "domain": "Intelligence Programs",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-24",
+      "sources": [
+        "S-0944"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0383",
+      "numId": 383,
+      "filename": "C-0383-mkultra-surviving-files.md",
+      "title": "MKUltra Surviving Files",
+      "domain": "Intelligence Programs",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-24",
+      "sources": [
+        "S-0943"
+      ],
+      "related": [
+        "C-0111"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0382",
+      "numId": 382,
+      "filename": "C-0382-operation-paperclip-foia-references.md",
+      "title": "Operation Paperclip FOIA References",
+      "domain": "Intelligence Programs",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-24",
+      "sources": [
+        "S-0942"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0381",
       "numId": 381,
@@ -5647,6 +5697,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0944",
+      "numId": 944,
+      "filename": "S-0944-operation-northwoods-nara-records.md",
+      "title": "Operation Northwoods NARA Records",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1962",
+      "verifyAt": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0943",
+      "numId": 943,
+      "filename": "S-0943-mkultra-nara-records.md",
+      "title": "MKUltra NARA Records",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1953",
+      "verifyAt": "https://www.archives.gov/research/guide-fed-records/groups/263.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0942",
+      "numId": 942,
+      "filename": "S-0942-operation-paperclip-nara-records.md",
+      "title": "Operation Paperclip NARA Records",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration",
+      "dateOfObject": "1945",
+      "verifyAt": "https://www.archives.gov/research/guide-fed-records/groups/462.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0941",
       "numId": 941,
