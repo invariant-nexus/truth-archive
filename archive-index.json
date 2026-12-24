@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-23T13:26:40.192Z",
+  "generatedAt": "2026-12-24T01:26:23.988Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 303,
+    "claims": 306,
     "documented": 63,
-    "sources": 809,
-    "citedSources": 549,
+    "sources": 812,
+    "citedSources": 552,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0375",
+      "numId": 375,
+      "filename": "C-0375-phantom-time-hypothesis.md",
+      "title": "Phantom Time Hypothesis by Heribert Illig",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0932"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0374",
+      "numId": 374,
+      "filename": "C-0374-british-calendar-act-1750.md",
+      "title": "British Calendar Act of 1750",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0931"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0373",
+      "numId": 373,
+      "filename": "C-0373-inter-gravissimas-1582.md",
+      "title": "Inter Gravissimas and the Gregorian Calendar Reform",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0930"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0372",
       "numId": 372,
@@ -5541,6 +5589,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0932",
+      "numId": 932,
+      "filename": "S-0932-chronology-of-the-middle-ages.md",
+      "title": "*Chronology of the Middle Ages* by Heribert Illig",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Munich",
+      "dateOfObject": "1990",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0931",
+      "numId": 931,
+      "filename": "S-0931-british-calendar-act-document.md",
+      "title": "British Calendar Act Document",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "The National Archives, UK",
+      "dateOfObject": "1750",
+      "verifyAt": "https://www.nationalarchives.gov.uk/pathways/citizenship/rise_of_democracy/legislation.htm",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0930",
+      "numId": 930,
+      "filename": "S-0930-gregorian-calendar-reform-document.md",
+      "title": "Gregorian Calendar Reform Document",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Vatican Secret Archive",
+      "dateOfObject": "1582",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0929",
       "numId": 929,
