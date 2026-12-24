@@ -1,16 +1,34 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-24T01:26:23.988Z",
+  "generatedAt": "2026-12-24T07:26:15.632Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 306,
+    "claims": 307,
     "documented": 63,
-    "sources": 812,
-    "citedSources": 552,
+    "sources": 813,
+    "citedSources": 553,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0378",
+      "numId": 378,
+      "filename": "C-0378-buache-map-tartary-1737.md",
+      "title": "Buache's Map of Tartary (1737)",
+      "domain": "Cartography",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0935"
+      ],
+      "related": [
+        "C-0354"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0375",
       "numId": 375,
@@ -5589,6 +5607,20 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0935",
+      "numId": 935,
+      "filename": "S-0935-buache-map-1737.md",
+      "title": "Philippe Buache's Map, 1737",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Archives of France",
+      "dateOfObject": "1737",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0932",
       "numId": 932,
