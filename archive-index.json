@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-24T19:26:26.399Z",
+  "generatedAt": "2026-12-25T01:26:16.520Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 312,
+    "claims": 315,
     "documented": 66,
-    "sources": 820,
-    "citedSources": 560,
+    "sources": 823,
+    "citedSources": 563,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0387",
+      "numId": 387,
+      "filename": "C-0387-rockefeller-foundation-charter.md",
+      "title": "Rockefeller Foundation Charter",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0947"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0386",
+      "numId": 386,
+      "filename": "C-0386-carnegie-foundation-charter.md",
+      "title": "Carnegie Foundation Charter",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0946"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0385",
+      "numId": 385,
+      "filename": "C-0385-smithsonian-institution-act-1846.md",
+      "title": "Smithsonian Institution Act of 1846",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0945"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0384",
       "numId": 384,
@@ -5697,6 +5745,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0947",
+      "numId": 947,
+      "filename": "S-0947-rockefeller-foundation-charter.md",
+      "title": "Rockefeller Foundation Charter",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Rockefeller Foundation",
+      "dateOfObject": "1913",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0946",
+      "numId": 946,
+      "filename": "S-0946-carnegie-foundation-charter.md",
+      "title": "Carnegie Foundation for the Advancement of Teaching Charter",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Carnegie Foundation",
+      "dateOfObject": "1906",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0945",
+      "numId": 945,
+      "filename": "S-0945-smithsonian-institution-act-1846.md",
+      "title": "Smithsonian Institution Act of 1846",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Smithsonian Institution",
+      "dateOfObject": "1846",
+      "verifyAt": "https://siarchives.si.edu/collections/siris_sic_1320",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0944",
       "numId": 944,
