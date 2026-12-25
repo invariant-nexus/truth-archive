@@ -1,16 +1,35 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-25T01:26:16.520Z",
+  "generatedAt": "2026-12-25T19:26:26.700Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 315,
+    "claims": 316,
     "documented": 66,
-    "sources": 823,
-    "citedSources": 563,
+    "sources": 825,
+    "citedSources": 565,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0389",
+      "numId": 389,
+      "filename": "C-0389-atmospheric-anomalies-in-historical-construction.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0950",
+        "S-0951"
+      ],
+      "related": [
+        "C-0186"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0387",
       "numId": 387,
@@ -5745,6 +5764,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0951",
+      "numId": 951,
+      "filename": "S-0951-atmospheric-science-research-report.md",
+      "title": "Scientific Analysis on Atmospheric Effects",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Atmospheric Science Journal",
+      "dateOfObject": "2020",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0950",
+      "numId": 950,
+      "filename": "S-0950-eiffel-tower-construction-photos.md",
+      "title": "Eiffel Tower Construction Photos",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1889",
+      "verifyAt": "https://www.loc.gov/pictures/item/2012649549/",
+      "imageUrl": "https://www.loc.gov/pictures/item/2012649549/",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0947",
       "numId": 947,
