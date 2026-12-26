@@ -1,16 +1,32 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-25T19:26:26.700Z",
+  "generatedAt": "2026-12-26T07:26:11.518Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 316,
-    "documented": 66,
-    "sources": 825,
-    "citedSources": 565,
+    "claims": 317,
+    "documented": 67,
+    "sources": 826,
+    "citedSources": 566,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0392",
+      "numId": 392,
+      "filename": "C-0392-operation-popeye-declassified-records.md",
+      "title": "Declassified records of Operation Popeye",
+      "domain": "Environmental",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        "S-0954"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0389",
       "numId": 389,
@@ -5764,6 +5780,22 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0954",
+      "numId": 954,
+      "filename": "S-0954-operation-popeye-declassified-records.md",
+      "title": "Declassified records of Operation Popeye",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives",
+      "dateOfObject": "1970",
+      "verifyAt": "https://www.archives.gov",
+      "imageUrl": "",
+      "externalRefs": [
+        "https://www.archives.gov/research/military/operation-popeye"
+      ],
+      "cited": true
+    },
     {
       "id": "S-0951",
       "numId": 951,
