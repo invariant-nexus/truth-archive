@@ -1,16 +1,34 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-26T19:26:41.760Z",
+  "generatedAt": "2026-12-27T07:26:11.001Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 320,
+    "claims": 321,
     "documented": 67,
-    "sources": 832,
-    "citedSources": 572,
+    "sources": 833,
+    "citedSources": 573,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0398",
+      "numId": 398,
+      "filename": "C-0398-social-media-suppression-patterns-lahaina-2023.md",
+      "title": "Social Media Suppression Patterns During Lahaina Disaster Coverage",
+      "domain": "Media Coverage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0963"
+      ],
+      "related": [
+        "C-0204"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0395",
       "numId": 395,
@@ -5840,6 +5858,20 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0963",
+      "numId": 963,
+      "filename": "S-0963-social-media-suppression-reports-digital-rights-orgs.md",
+      "title": "Social Media Suppression Reports",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Various Digital Rights Organizations",
+      "dateOfObject": "2023",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0960",
       "numId": 960,
