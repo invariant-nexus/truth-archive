@@ -1,16 +1,32 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-28T03:39:42.596Z",
+  "generatedAt": "2026-12-28T15:39:31.609Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 322,
-    "documented": 67,
-    "sources": 835,
-    "citedSources": 575,
+    "claims": 323,
+    "documented": 68,
+    "sources": 836,
+    "citedSources": 576,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0403",
+      "numId": 403,
+      "filename": "C-0403-buache-map-of-tartary-1737.md",
+      "title": "Buache's Map of Tartary (1737)",
+      "domain": "Cartography",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-28",
+      "sources": [
+        "S-0970"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0400",
       "numId": 400,
@@ -5878,6 +5894,20 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0970",
+      "numId": 970,
+      "filename": "S-0970-buache-map-1737.md",
+      "title": "Philippe Buache's Map, 1737",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "1737",
+      "verifyAt": "https://www.bl.uk",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0967",
       "numId": 967,
