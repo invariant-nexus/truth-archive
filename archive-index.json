@@ -1,16 +1,33 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-28T15:39:31.609Z",
+  "generatedAt": "2026-12-28T21:39:36.862Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 323,
+    "claims": 324,
     "documented": 68,
-    "sources": 836,
-    "citedSources": 576,
+    "sources": 838,
+    "citedSources": 578,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0406",
+      "numId": 406,
+      "filename": "C-0406-bretton-woods-1944-implications.md",
+      "title": "Bretton Woods Conference of 1944 and Its Implications",
+      "domain": "Financial Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0975",
+        "S-0976"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0403",
       "numId": 403,
@@ -5894,6 +5911,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0976",
+      "numId": 976,
+      "filename": "S-0976-international-monetary-system-history.md",
+      "title": "The International Monetary System: 1945-1985",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "International Monetary Fund",
+      "dateOfObject": "1985",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0975",
+      "numId": 975,
+      "filename": "S-0975-bretton-woods-agreement.md",
+      "title": "Bretton Woods Agreement of 1944",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "U.S. Department of State",
+      "dateOfObject": "1944",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0970",
       "numId": 970,
