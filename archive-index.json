@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-27T15:37:29.834Z",
+  "generatedAt": "2026-12-28T03:39:42.596Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 321,
+    "claims": 322,
     "documented": 67,
-    "sources": 833,
-    "citedSources": 573,
+    "sources": 835,
+    "citedSources": 575,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0400",
+      "numId": 400,
+      "filename": "C-0400-septuagint-masoretic-text-variants.md",
+      "title": "Textual Variants between Septuagint and Masoretic Text",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0966",
+        "S-0967"
+      ],
+      "related": [
+        "C-0045",
+        "C-0273"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0398",
       "numId": 398,
@@ -5858,6 +5878,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0967",
+      "numId": 967,
+      "filename": "S-0967-masoretic-text-codex-leningradensis.md",
+      "title": "The Masoretic Text, Codex Leningradensis",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Russia",
+      "dateOfObject": "~1008 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0966",
+      "numId": 966,
+      "filename": "S-0966-septuagint-codex-vaticanus.md",
+      "title": "Septuagint Manuscript, Codex Vaticanus",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~350 CE",
+      "verifyAt": "https://www.vaticanlibrary.va/en/collections/greek-manuscripts",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0963",
       "numId": 963,
