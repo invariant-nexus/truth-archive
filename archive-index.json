@@ -1,16 +1,74 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-28T21:39:36.862Z",
+  "generatedAt": "2026-12-29T03:40:10.719Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 324,
-    "documented": 68,
-    "sources": 838,
-    "citedSources": 578,
+    "claims": 327,
+    "documented": 70,
+    "sources": 844,
+    "citedSources": 584,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0409",
+      "numId": 409,
+      "filename": "C-0409-operation-northwoods-joint-chiefs-memo.md",
+      "title": "Operation Northwoods: A Controversial Proposal",
+      "domain": "Intelligence Programs",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-29",
+      "sources": [
+        "S-0981",
+        "S-0982"
+      ],
+      "related": [
+        "C-0099"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0408",
+      "numId": 408,
+      "filename": "C-0408-mkultra-surviving-files.md",
+      "title": "MKUltra and Its Legacy",
+      "domain": "Intelligence Programs",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-29",
+      "sources": [
+        "S-0979",
+        "S-0980"
+      ],
+      "related": [
+        "C-0011"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0407",
+      "numId": 407,
+      "filename": "C-0407-operation-paperclip-foia-references.md",
+      "title": "Operation Paperclip and its Impact on US Intelligence",
+      "domain": "Intelligence Programs",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0977",
+        "S-0978"
+      ],
+      "related": [
+        "C-010",
+        "C-0358"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0406",
       "numId": 406,
@@ -5911,6 +5969,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0982",
+      "numId": 982,
+      "filename": "S-0982-operation-northwoods-foia-references.md",
+      "title": "Operation Northwoods FOIA Documents",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "CIA",
+      "dateOfObject": "2020",
+      "verifyAt": "https://www.cia.gov/library/readingroom/docs/2020-00024.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0981",
+      "numId": 981,
+      "filename": "S-0981-operation-northwoods-records.md",
+      "title": "Operation Northwoods Records",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration (NARA)",
+      "dateOfObject": "1962",
+      "verifyAt": "https://catalog.archives.gov/id/341",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0980",
+      "numId": 980,
+      "filename": "S-0980-mkultra-foia-references.md",
+      "title": "MKUltra FOIA Documents",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "CIA",
+      "dateOfObject": "2016",
+      "verifyAt": "https://www.cia.gov/library/readingroom/docs/2016-10288.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0979",
+      "numId": 979,
+      "filename": "S-0979-mkultra-surviving-files.md",
+      "title": "MKUltra Surviving Files",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration (NARA)",
+      "dateOfObject": "1953-1973",
+      "verifyAt": "https://catalog.archives.gov/id/263",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0978",
+      "numId": 978,
+      "filename": "S-0978-operation-paperclip-foia-references.md",
+      "title": "Operation Paperclip FOIA Documents",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "CIA",
+      "dateOfObject": "2011",
+      "verifyAt": "https://www.cia.gov/library/readingroom/docs/2011-00157.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0977",
+      "numId": 977,
+      "filename": "S-0977-operation-paperclip-records.md",
+      "title": "Operation Paperclip Records",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives and Records Administration (NARA)",
+      "dateOfObject": "1945-1970",
+      "verifyAt": "https://catalog.archives.gov/id/373",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0976",
       "numId": 976,
