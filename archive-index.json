@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-29T03:40:10.719Z",
+  "generatedAt": "2026-12-29T09:39:42.406Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 327,
+    "claims": 330,
     "documented": 70,
-    "sources": 844,
-    "citedSources": 584,
+    "sources": 847,
+    "citedSources": 587,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0412",
+      "numId": 412,
+      "filename": "C-0412-rockefeller-foundation-charter.md",
+      "title": "Rockefeller Foundation Charter",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0985"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0411",
+      "numId": 411,
+      "filename": "C-0411-carnegie-foundation-charter.md",
+      "title": "Carnegie Foundation Charter",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0984"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0410",
+      "numId": 410,
+      "filename": "C-0410-smithsonian-institution-act-1846.md",
+      "title": "Smithsonian Institution Act of 1846",
+      "domain": "Institutional Origins",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0983"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0409",
       "numId": 409,
@@ -5969,6 +6017,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0985",
+      "numId": 985,
+      "filename": "S-0985-rockefeller-foundation-charter.md",
+      "title": "Rockefeller Foundation Charter",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "New York State Department of State",
+      "dateOfObject": "1913",
+      "verifyAt": "https://www.dos.ny.gov/corps/bus_entity_search.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0984",
+      "numId": 984,
+      "filename": "S-0984-carnegie-foundation-charter.md",
+      "title": "Carnegie Foundation Charter",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "New Jersey Division of Revenue",
+      "dateOfObject": "1905",
+      "verifyAt": "https://www.nj.gov/treasury/revenue/charter-corporations.shtml",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0983",
+      "numId": 983,
+      "filename": "S-0983-smithsonian-institution-act-1846.md",
+      "title": "Smithsonian Institution Act of 1846",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "U.S. National Archives",
+      "dateOfObject": "1846",
+      "verifyAt": "https://www.archives.gov/explore/american-origin/american-laws",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0982",
       "numId": 982,
