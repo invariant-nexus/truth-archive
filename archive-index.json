@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-29T09:39:42.406Z",
+  "generatedAt": "2026-12-29T15:39:47.986Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 330,
+    "claims": 331,
     "documented": 70,
-    "sources": 847,
-    "citedSources": 587,
+    "sources": 849,
+    "citedSources": 589,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0414",
+      "numId": 414,
+      "filename": "C-0414-carnegie-foundation-reports-influence.md",
+      "title": "Carnegie Foundation Reports and Their Impact on Education",
+      "domain": "Education Design",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0988",
+        "S-0989"
+      ],
+      "related": [
+        "C-0146",
+        "C-0133"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0412",
       "numId": 412,
@@ -6017,6 +6037,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0989",
+      "numId": 989,
+      "filename": "S-0989-study-of-american-education-1919.md",
+      "title": "A Study of American Education",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Harvard University Archives",
+      "dateOfObject": "1919",
+      "verifyAt": "https://harvard.edu/archives/carnegie-education-study",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0988",
+      "numId": 988,
+      "filename": "S-0988-flexner-report-1910.md",
+      "title": "The Flexner Report",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Carnegie Foundation for the Advancement of Teaching",
+      "dateOfObject": "1910",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0985",
       "numId": 985,
