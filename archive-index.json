@@ -1,17 +1,55 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2027-01-01T08:04:20.993Z",
+  "generatedAt": "2027-01-01T08:05:21.633Z",
   "generatorVersion": "0.6.0",
   "counts": {
-    "claims": 332,
-    "documented": 70,
-    "anchored": 0,
-    "sources": 851,
-    "citedSources": 591,
+    "claims": 334,
+    "documented": 72,
+    "anchored": 2,
+    "sources": 853,
+    "citedSources": 593,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0418",
+      "numId": 418,
+      "filename": "C-0418-weather-control-research-1962.md",
+      "title": "Overview of Weather Control Using Silver Iodide",
+      "domain": "Environmental",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2027-01-01",
+      "claimSha256": "7f3371c77c3775c5f9d3b428789bbd9f8be5ded2284861b7bdd7e2a98f2bddd0",
+      "trustLayerTx": "0xd67d11473551498e6983b80a54ec44087d95c029003c8f0b224fe92729e36eb1",
+      "trustLayerBlock": "5437911",
+      "sources": [
+        "S-0995"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0417",
+      "numId": 417,
+      "filename": "C-0417-silver-iodide-cloud-seeding-research.md",
+      "title": "Silver Iodide Cloud Seeding Rates and Precipitation Effects",
+      "domain": "Environmental",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2027-01-01",
+      "claimSha256": "cbe015bdacdaec0b1360911d1031a2b9693011bd55b73738528b5f5373321d5f",
+      "trustLayerTx": "0xdf243328c216e096c231f10c743a680c8896bf7c8ba74f2f447df621803ae44f",
+      "trustLayerBlock": "5437911",
+      "sources": [
+        "S-0994"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0416",
       "numId": 416,
@@ -7053,6 +7091,40 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0995",
+      "numId": 995,
+      "filename": "S-0995-weather-control-research-1962.md",
+      "title": "WIDESPREAD CONTROL OF WEATHER BY SILVER IODIDE SEEDING",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Elsevier",
+      "dateOfObject": "1962",
+      "verifyAt": "https://doi.org/10.1016/b978-1-4831-9908-5.50030-7",
+      "capturedAt": "2027-01-01T08:05:04.683Z",
+      "contentSha256": "e1dd9380b3872af3ee052196b95d88c3fcea93789c94e112c1a4e97a7e90d215",
+      "waybackUrl": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0994",
+      "numId": 994,
+      "filename": "S-0994-silver-iodide-cloud-seeding-research.md",
+      "title": "Silver Iodide Cloud Seeding Rates and Corresponding Precipitation",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Weather Modification Association",
+      "dateOfObject": "2000",
+      "verifyAt": "https://doi.org/10.54782/001c.132941",
+      "capturedAt": "2027-01-01T08:04:56.254Z",
+      "contentSha256": "4e45407c0c0e2b903f39a7ab82ad43d9490081635b2ddb2ee5e0b846bf449b4b",
+      "waybackUrl": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0993",
       "numId": 993,
